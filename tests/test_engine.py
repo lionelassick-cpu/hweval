@@ -262,7 +262,11 @@ def gone(pid: int, within_s: float = 10.0) -> bool:
             os.kill(pid, 0)
         except ProcessLookupError:
             return True
-        if Path(f"/proc/{pid}/stat").read_text().split()[2] == "Z":  # exited, waiting to be reaped
+        try:
+            state = Path(f"/proc/{pid}/stat").read_text().split()[2]
+        except FileNotFoundError:  # reaped between the two checks
+            return True
+        if state == "Z":  # exited, waiting to be reaped
             return True
         time.sleep(0.05)
     return False
