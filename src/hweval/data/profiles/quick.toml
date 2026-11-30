@@ -1,0 +1,12 @@
+name = "quick"
+description = "Inventory and short low-risk basic tests."
+tests = [
+  "power.configuration",
+  "compat.linux",
+  "gpu.capabilities",
+  "battery.health",
+  "display.info",
+  "cpu.single_thread",
+  "cpu.multi_thread",
+  "memory.bandwidth",
+]

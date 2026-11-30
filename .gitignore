@@ -1,0 +1,36 @@
+# Raw measurement data is private and never tracked.
+/reports/private/
+/data/private/
+
+# reports/public/, portfolio/ and public-*.json are tracked. They must only contain evaluations
+# in the state approved_for_publication (see docs/privacy.md); build the portfolio without --preview.
+
+# Local working notes and assistant instructions
+/CLAUDE.md
+/PROJECT_STATUS.md
+/.claude/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets, editors, operating system
+.env
+.env.*
+*.key
+*.pem
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store

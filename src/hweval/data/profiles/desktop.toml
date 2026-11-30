@@ -1,0 +1,21 @@
+name = "desktop"
+description = "Performance, components, stability and energy behaviour."
+tests = [
+  "power.configuration",
+  "compat.linux",
+  "compat.kernel_log",
+  "storage.health",
+  "gpu.capabilities",
+  "gpu.vulkan_enumeration",
+  "power.idle",
+  "cpu.single_thread",
+  "cpu.multi_thread",
+  "cpu.thread_scaling",
+  "cpu.compile",
+  "cpu.short_load",
+  "memory.bandwidth",
+  "memory.latency",
+  "storage.file_io",
+  "power.load_efficiency",
+  "cpu.sustained",
+]

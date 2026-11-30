@@ -1,0 +1,590 @@
+{
+  "schema_version": "1.0",
+  "evaluation_id": "20261130T003741Z-237139",
+  "device_id": "dev-da1d7d05ac86",
+  "device_slug": "asus-zenbook-s16-um5606wa",
+  "device_name": "ASUS ZenBook S 16 UM5606WA",
+  "device_category": "laptop",
+  "framework_version": "0.1.0",
+  "profile": "manufacturer",
+  "created_at": "2026-11-30T00:37:41+00:00",
+  "finished_at": "2026-11-30T01:12:48+00:00",
+  "publication_state": "approved_for_publication",
+  "approved_for_publication": true,
+  "synthetic": false,
+  "environment": {
+    "kernel": "7.3.5-200.fc44.x86_64",
+    "firmware_version": "UM5606WA.321",
+    "on_ac_power": true,
+    "platform_profile": "quiet",
+    "tuned_profile": "powersave",
+    "governor": "powersave",
+    "energy_performance_preference": "power",
+    "boost_enabled": false,
+    "distribution": "Fedora Linux",
+    "version": "44",
+    "desktop": "sway",
+    "sway_version": "1.11"
+  },
+  "disclosure": {
+    "acquisition": "not_declared",
+    "publication_restrictions": "not_declared",
+    "conflicts_of_interest": "not_declared",
+    "manufacturer_relationship": "not_declared",
+    "report_licence": "CC BY 4.0, © 2026 lionelassick"
+  },
+  "tests": [
+    {
+      "id": "power.configuration",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 0,
+      "duration_s": 0.0,
+      "parameters": {}
+    },
+    {
+      "id": "compat.linux",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 0,
+      "duration_s": 0.001,
+      "parameters": {}
+    },
+    {
+      "id": "compat.kernel_log",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 0,
+      "duration_s": 0.035,
+      "parameters": {}
+    },
+    {
+      "id": "session.wayland_sway",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 0,
+      "duration_s": 0.0,
+      "parameters": {}
+    },
+    {
+      "id": "display.info",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 0,
+      "duration_s": 0.0,
+      "parameters": {}
+    },
+    {
+      "id": "battery.health",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 0,
+      "duration_s": 0.019,
+      "parameters": {}
+    },
+    {
+      "id": "storage.health",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 0,
+      "duration_s": 0.021,
+      "parameters": {}
+    },
+    {
+      "id": "network.status",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 0,
+      "duration_s": 0.004,
+      "parameters": {}
+    },
+    {
+      "id": "gpu.capabilities",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 0,
+      "duration_s": 0.0,
+      "parameters": {}
+    },
+    {
+      "id": "power.idle",
+      "version": "1.1",
+      "status": "completed",
+      "risk_class": 0,
+      "duration_s": 40.663,
+      "parameters": {
+        "duration_s": 30.0,
+        "interval_s": 1.0,
+        "settle_s": 10.0
+      }
+    },
+    {
+      "id": "gpu.vulkan_enumeration",
+      "version": "1.0",
+      "status": "passed",
+      "risk_class": 1,
+      "duration_s": 0.045,
+      "parameters": {}
+    },
+    {
+      "id": "network.gateway_latency",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 1,
+      "duration_s": 5.995,
+      "parameters": {
+        "count": 30,
+        "interval_s": 0.2
+      }
+    },
+    {
+      "id": "cpu.single_thread",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 1,
+      "duration_s": 60.84,
+      "parameters": {
+        "seconds": 1.0,
+        "repetitions": 7,
+        "warmup_s": 3.0
+      }
+    },
+    {
+      "id": "cpu.multi_thread",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 1,
+      "duration_s": 45.56,
+      "parameters": {
+        "seconds": 1.0,
+        "repetitions": 7,
+        "warmup_s": 8.0
+      }
+    },
+    {
+      "id": "cpu.thread_scaling",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 1,
+      "duration_s": 79.011,
+      "parameters": {
+        "seconds": 0.5,
+        "repetitions": 5,
+        "warmup_s": 3.0
+      }
+    },
+    {
+      "id": "cpu.compile",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 1,
+      "duration_s": 14.048,
+      "parameters": {
+        "units": 40,
+        "repetitions": 5
+      }
+    },
+    {
+      "id": "cpu.short_load",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 1,
+      "duration_s": 45.738,
+      "parameters": {
+        "window_s": 3.0,
+        "windows": 15
+      }
+    },
+    {
+      "id": "memory.bandwidth",
+      "version": "1.1",
+      "status": "completed",
+      "risk_class": 1,
+      "duration_s": 4.939,
+      "parameters": {
+        "array_mib": 128,
+        "repetitions": 10,
+        "warmup_s": 2.0
+      }
+    },
+    {
+      "id": "memory.latency",
+      "version": "1.1",
+      "status": "completed",
+      "risk_class": 1,
+      "duration_s": 39.833,
+      "parameters": {
+        "sizes_kib": [
+          16,
+          32,
+          256,
+          1024,
+          4096,
+          12288,
+          32768,
+          131072,
+          262144
+        ],
+        "repetitions": 5,
+        "warmup_s": 3.0
+      }
+    },
+    {
+      "id": "storage.file_io",
+      "version": "1.0",
+      "status": "passed",
+      "risk_class": 1,
+      "duration_s": 3.657,
+      "parameters": {
+        "file_mib": 256,
+        "repetitions": 5,
+        "random_reads": 4000,
+        "sync_writes": 300
+      }
+    },
+    {
+      "id": "power.load_efficiency",
+      "version": "1.0",
+      "status": "completed",
+      "risk_class": 1,
+      "duration_s": 27.142,
+      "parameters": {
+        "window_s": 3.0,
+        "windows": 8
+      }
+    },
+    {
+      "id": "math.matmul",
+      "version": "1.1",
+      "status": "passed",
+      "risk_class": 1,
+      "duration_s": 8.815,
+      "parameters": {
+        "warmup_s": 2.0,
+        "sizes": [
+          256,
+          512,
+          1024,
+          2048
+        ],
+        "repetitions": 7
+      }
+    },
+    {
+      "id": "math.linear_solve",
+      "version": "1.1",
+      "status": "passed",
+      "risk_class": 1,
+      "duration_s": 4.44,
+      "parameters": {
+        "warmup_s": 2.0,
+        "sizes": [
+          1000,
+          2000
+        ],
+        "repetitions": 7
+      }
+    },
+    {
+      "id": "math.eigen",
+      "version": "1.1",
+      "status": "passed",
+      "risk_class": 1,
+      "duration_s": 4.558,
+      "parameters": {
+        "warmup_s": 2.0,
+        "sizes": [
+          500,
+          1000
+        ],
+        "repetitions": 5
+      }
+    },
+    {
+      "id": "math.fft",
+      "version": "1.1",
+      "status": "passed",
+      "risk_class": 1,
+      "duration_s": 10.121,
+      "parameters": {
+        "warmup_s": 2.0,
+        "sizes": [
+          65536,
+          1048576,
+          4194304,
+          1000003
+        ],
+        "repetitions": 9
+      }
+    },
+    {
+      "id": "math.sparse",
+      "version": "1.1",
+      "status": "passed",
+      "risk_class": 1,
+      "duration_s": 6.69,
+      "parameters": {
+        "warmup_s": 2.0,
+        "grids": [
+          200,
+          400
+        ],
+        "repetitions": 5,
+        "rtol": 1e-08
+      }
+    },
+    {
+      "id": "math.quadrature",
+      "version": "1.1",
+      "status": "passed",
+      "risk_class": 1,
+      "duration_s": 2.415,
+      "parameters": {
+        "warmup_s": 2.0,
+        "batch": 200,
+        "repetitions": 7
+      }
+    },
+    {
+      "id": "math.monte_carlo",
+      "version": "1.1",
+      "status": "passed",
+      "risk_class": 1,
+      "duration_s": 3.307,
+      "parameters": {
+        "warmup_s": 2.0,
+        "samples": 20000000,
+        "chunk": 1000000,
+        "repetitions": 5
+      }
+    },
+    {
+      "id": "math.optimization",
+      "version": "1.1",
+      "status": "passed",
+      "risk_class": 1,
+      "duration_s": 2.333,
+      "parameters": {
+        "warmup_s": 2.0,
+        "dimension": 20,
+        "repetitions": 7
+      }
+    },
+    {
+      "id": "math.ode",
+      "version": "1.1",
+      "status": "passed",
+      "risk_class": 1,
+      "duration_s": 2.494,
+      "parameters": {
+        "warmup_s": 2.0,
+        "t_end": 200.0,
+        "rtol": 1e-10,
+        "repetitions": 7
+      }
+    },
+    {
+      "id": "math.symbolic",
+      "version": "1.1",
+      "status": "passed",
+      "risk_class": 1,
+      "duration_s": 10.893,
+      "parameters": {
+        "warmup_s": 2.0,
+        "repetitions": 5
+      }
+    },
+    {
+      "id": "math.thread_scaling",
+      "version": "1.1",
+      "status": "passed",
+      "risk_class": 1,
+      "duration_s": 18.69,
+      "parameters": {
+        "warmup_s": 2.0,
+        "n": 1536,
+        "repetitions": 5
+      }
+    },
+    {
+      "id": "audio.config",
+      "version": "1.1",
+      "status": "completed",
+      "risk_class": 0,
+      "duration_s": 0.087,
+      "parameters": {}
+    }
+  ],
+  "not_executed": {},
+  "findings": [
+    {
+      "id": "power-frequency-limited",
+      "title": "cpufreq reports a frequency limit well below the hardware maximum",
+      "component": "cpu power management",
+      "severity": "minor",
+      "evidence_level": "observed",
+      "cause_status": "possible_cause",
+      "source_test": "power.configuration"
+    },
+    {
+      "id": "cpu-vulnerability-unmitigated",
+      "title": "Kernel reports a CPU vulnerability as not mitigated",
+      "component": "cpu microcode / firmware",
+      "severity": "minor",
+      "evidence_level": "observed",
+      "cause_status": null,
+      "source_test": "compat.linux"
+    },
+    {
+      "id": "kernel-acpi-bios-error",
+      "title": "ACPI errors from firmware tables",
+      "component": "linux kernel log",
+      "severity": "minor",
+      "evidence_level": "observed",
+      "cause_status": null,
+      "source_test": "compat.kernel_log"
+    },
+    {
+      "id": "kernel-firmware-bug",
+      "title": "Kernel reports a firmware bug",
+      "component": "linux kernel log",
+      "severity": "minor",
+      "evidence_level": "observed",
+      "cause_status": null,
+      "source_test": "compat.kernel_log"
+    },
+    {
+      "id": "kernel-asoc-no-machine-driver",
+      "title": "No ASoC machine driver for the audio coprocessor",
+      "component": "linux kernel log",
+      "severity": "info",
+      "evidence_level": "observed",
+      "cause_status": null,
+      "source_test": "compat.kernel_log"
+    },
+    {
+      "id": "kernel-asus-wmi-fan-curve",
+      "title": "Factory fan curve query fails",
+      "component": "linux kernel log",
+      "severity": "info",
+      "evidence_level": "observed",
+      "cause_status": null,
+      "source_test": "compat.kernel_log"
+    },
+    {
+      "id": "kernel-bt-unsupported-command",
+      "title": "Bluetooth controller advertises an unsupported HCI command",
+      "component": "linux kernel log",
+      "severity": "info",
+      "evidence_level": "observed",
+      "cause_status": null,
+      "source_test": "compat.kernel_log"
+    },
+    {
+      "id": "kernel-wifi-work-suspend",
+      "title": "Wireless work queued during suspend",
+      "component": "linux kernel log",
+      "severity": "info",
+      "evidence_level": "observed",
+      "cause_status": null,
+      "source_test": "compat.kernel_log"
+    },
+    {
+      "id": "kernel-rate-limited-messages",
+      "title": "A driver logs faster than the kernel rate limit",
+      "component": "linux kernel log",
+      "severity": "info",
+      "evidence_level": "observed",
+      "cause_status": null,
+      "source_test": "compat.kernel_log"
+    },
+    {
+      "id": "kernel-typec-pm-order",
+      "title": "USB Type-C power management ordering warning",
+      "component": "linux kernel log",
+      "severity": "info",
+      "evidence_level": "observed",
+      "cause_status": null,
+      "source_test": "compat.kernel_log"
+    },
+    {
+      "id": "kernel-hid-feature-report",
+      "title": "HID feature report mismatch on an input device",
+      "component": "linux kernel log",
+      "severity": "info",
+      "evidence_level": "observed",
+      "cause_status": null,
+      "source_test": "compat.kernel_log"
+    },
+    {
+      "id": "kernel-asus-armoury-limits",
+      "title": "No power limit table for this model in asus_armoury",
+      "component": "linux kernel log",
+      "severity": "info",
+      "evidence_level": "observed",
+      "cause_status": null,
+      "source_test": "compat.kernel_log"
+    },
+    {
+      "id": "display-panel-power-savings",
+      "title": "Panel power saving level 3 is active on eDP-1",
+      "component": "display",
+      "severity": "info",
+      "evidence_level": "observed",
+      "cause_status": "possible_cause",
+      "source_test": "display.info"
+    },
+    {
+      "id": "battery-threshold-inconsistent",
+      "title": "UPower reports a charge start threshold above the end threshold",
+      "component": "battery / UPower",
+      "severity": "info",
+      "evidence_level": "observed",
+      "cause_status": "unconfirmed_hypothesis",
+      "source_test": "battery.health"
+    },
+    {
+      "id": "cpu-frequency-above-reported-limit",
+      "title": "Observed CPU frequency exceeds the limit reported by cpufreq",
+      "component": "cpu power management",
+      "severity": "minor",
+      "evidence_level": "reproduced",
+      "cause_status": "unconfirmed_hypothesis",
+      "source_test": "cpu.single_thread, cpu.multi_thread"
+    },
+    {
+      "id": "audio-capture-gain-range",
+      "title": "Microphone source volume drives a hardware gain range of up to +60 dB",
+      "component": "audio capture (Realtek ALC294)",
+      "severity": "info",
+      "evidence_level": "observed",
+      "cause_status": "unconfirmed_hypothesis",
+      "source_test": "audio.config"
+    }
+  ],
+  "files": {
+    "REFERENCE_REPORT.md": "aa45482990d70024972cb05543f471ce2ef7bd63012ea60a5f472284c607ad16",
+    "benchmark-summary.json": "ce0a2db5c73e8cd5c0cf8a90fd2af6d8acc29a9fd3329f95ae7ef3a0c207862f",
+    "capabilities.json": "581f0d9d5b1b5403df687f2ff9bad9c37b33e9310df6f9f8af767794b34e3417",
+    "charts/cpu-short-load.svg": "76f5ed18f2f1f49d4f3495fbdd0a677c4860b31198ae6976ff58908197066230",
+    "charts/cpu-single-fp_scalar_rate.svg": "1cd69bc04cf2b34447395f083c8d5726e2303594af55094870807961f5d99b63",
+    "charts/cpu-single-int_rate.svg": "a35cccf9691a33de2b0c6d1b31efc67ce8299aa0973f94685b0deca084d6599a",
+    "charts/cpu-single-vector_rate.svg": "69f50e316493ce833a2bc494435e4e5d01283f6d3b283da4d985d5a152a6414c",
+    "charts/cpu-thread-scaling.svg": "7213d0e80a222b66301ef409e603181c6e125a013db719227129882c848223ed",
+    "charts/math-matmul.svg": "7b580a556a03d9ce3f9458820d5139b61682cc842815ef1ac7e395ab4e6b865b",
+    "charts/math-thread-scaling.svg": "93b9f002acdb79df3c410acf88ee868c236ca8efd35d4ae1f1240fc467f90ad0",
+    "charts/memory-latency.svg": "00e321533582d9364a9dc4eb7fe46d8a35293d2e2594c16e9070c55e48ba16d2",
+    "charts/thermal-cpu_temp_c.svg": "8f5c62eb69cc08ba1201eaaaa17b16f40053102f16a0b9818fd42a05f67c76da",
+    "charts/thermal-freq_mean_mhz.svg": "5062497dbe6c53a09433c92b635bcd8cf9a30b3e696fadccf61f2fc9508a7da4",
+    "charts/thermal-package_power_w.svg": "96270ca3dedad92dc26edf02a160dff61ef6f20ec7ca49f2213227b29ab9df0f",
+    "manufacturer-summary.md": "394c35ed0a05625a27f89d0e7153a7b3daecf56d9e9ca5d2a0cfb134760a9982",
+    "manufacturer-summary.pdf": "ea8f78e4e59237936ff6bb3e461f9ccb6afdeb563036d83722cba46a397fbf49",
+    "report.html": "05958e940c52d27ad7797bc37eb8fba087d8e6a0ce680e357ab512f8361f4fb9",
+    "report.pdf": "60b0048cb3d362adccf66d95e913571b32208bcc85f90a47cc7d0b081f477c58",
+    "reproduction.md": "c9af3254036476de9f19c3856a60a17fae1733c20f446a2051e91a96fa459d99"
+  },
+  "vetted_version_literals": [
+    "0.3.34.237",
+    "1.1.2.64"
+  ]
+}

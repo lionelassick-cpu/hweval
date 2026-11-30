@@ -1,0 +1,19 @@
+name = "linux-compatibility"
+description = "Drivers, Wayland, Sway and device functionality."
+tests = [
+  "power.configuration",
+  "compat.linux",
+  "compat.kernel_log",
+  "session.wayland_sway",
+  "display.info",
+  "battery.health",
+  "storage.health",
+  "audio.config",
+  "network.status",
+  "gpu.capabilities",
+  "gpu.vulkan_enumeration",
+  "network.gateway_latency",
+  "manual.input_devices",
+  "manual.suspend_resume",
+  "manual.camera",
+]

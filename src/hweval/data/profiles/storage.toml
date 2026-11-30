@@ -1,0 +1,6 @@
+name = "storage"
+description = "Safe storage benchmarks and health information."
+tests = [
+  "storage.health",
+  "storage.file_io",
+]

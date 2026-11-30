@@ -1,0 +1,8 @@
+name = "ai"
+description = "Local AI hardware and compute backends (capability detection only, no downloads)."
+tests = [
+  "power.configuration",
+  "gpu.capabilities",
+  "gpu.vulkan_enumeration",
+  "math.matmul",
+]

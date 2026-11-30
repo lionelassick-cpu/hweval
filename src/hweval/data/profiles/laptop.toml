@@ -1,0 +1,26 @@
+name = "laptop"
+description = "CPU, GPU, memory, storage, battery, Linux compatibility and temperature."
+tests = [
+  "power.configuration",
+  "compat.linux",
+  "compat.kernel_log",
+  "session.wayland_sway",
+  "display.info",
+  "battery.health",
+  "storage.health",
+  "audio.config",
+  "network.status",
+  "gpu.capabilities",
+  "power.idle",
+  "gpu.vulkan_enumeration",
+  "network.gateway_latency",
+  "cpu.single_thread",
+  "cpu.multi_thread",
+  "cpu.thread_scaling",
+  "cpu.compile",
+  "cpu.short_load",
+  "memory.bandwidth",
+  "memory.latency",
+  "storage.file_io",
+  "power.load_efficiency",
+]

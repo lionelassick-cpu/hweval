@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hweval"
+version = "0.1.0"
+description = "Local, reproducible hardware evaluation framework (Linux first)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "LICENSE-CC-BY-4.0", "NOTICE"]
+maintainers = [{ name = "lionelassick" }]
+keywords = ["hardware", "benchmark", "linux", "compatibility", "evaluation", "reproducibility"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Benchmark",
+    "Topic :: System :: Hardware",
+]
+dependencies = ["pydantic>=2.7", "click>=8.1", "jinja2>=3.1"]
+
+[project.optional-dependencies]
+science = ["numpy>=1.26", "scipy>=1.11", "sympy>=1.12", "threadpoolctl>=3.2"]
+pdf = ["weasyprint>=62"]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.11", "jsonschema>=4.20"]
+
+[project.urls]
+Repository = "https://github.com/lionelassick-cpu/hweval"
+Documentation = "https://github.com/lionelassick-cpu/hweval/tree/main/docs"
+Changelog = "https://github.com/lionelassick-cpu/hweval/blob/main/CHANGELOG.md"
+
+[project.scripts]
+hweval = "hweval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+hweval = ["data/**/*", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["tests"]
+
+[tool.ruff]
+line-length = 110
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+# Line length is enforced by the formatter; what remains are string literals it cannot split.
+ignore = ["E501", "SIM108"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src"]
+check_untyped_defs = true
+warn_unused_ignores = true
+no_implicit_optional = true
+
+[[tool.mypy.overrides]]
+module = ["scipy.*", "sympy.*", "threadpoolctl.*", "weasyprint.*"]
+ignore_missing_imports = true

@@ -1,0 +1,1083 @@
+{
+  "project": "hweval – Open Hardware Evaluation Framework",
+  "framework_version": "0.1.0",
+  "generated_at": "2026-11-30T01:51:04+00:00",
+  "plugin_api_version": 1,
+  "definitions": {
+    "implemented": "test module exists and is covered by automated software tests",
+    "verified": "ran to a successful execution status on real hardware in a stored evaluation",
+    "execution_status_is_not_a_device_verdict": true
+  },
+  "test_modules_implemented": [
+    {
+      "id": "audio.config",
+      "version": "1.1",
+      "name": "Audio configuration diagnostics",
+      "category": "audio",
+      "risk_class": 0,
+      "interactive": false,
+      "expected_runtime_s": 5,
+      "metrics": {
+        "capture_gain_current": "dB",
+        "capture_gain_maximum": "dB"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "battery.health",
+      "version": "1.0",
+      "name": "Battery capacity and configuration",
+      "category": "energy",
+      "risk_class": 0,
+      "interactive": false,
+      "expected_runtime_s": 3,
+      "metrics": {
+        "full_charge_capacity": "Wh",
+        "design_capacity": "Wh",
+        "capacity_ratio": "%",
+        "discharge_power": "W"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "compat.kernel_log",
+      "version": "1.0",
+      "name": "Kernel message analysis",
+      "category": "linux_compatibility",
+      "risk_class": 0,
+      "interactive": false,
+      "expected_runtime_s": 10,
+      "metrics": {
+        "warning_or_error_messages": "1",
+        "suspend_entries": "1",
+        "suspend_exits": "1"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "compat.linux",
+      "version": "1.0",
+      "name": "Linux compatibility inventory",
+      "category": "linux_compatibility",
+      "risk_class": 0,
+      "interactive": false,
+      "expected_runtime_s": 3,
+      "metrics": {
+        "pci_devices": "1",
+        "pci_functions_without_driver": "1"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "cpu.compile",
+      "version": "1.0",
+      "name": "Compilation throughput",
+      "category": "cpu",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 40,
+      "metrics": {
+        "compile_time": "s"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "cpu.multi_thread",
+      "version": "1.0",
+      "name": "Multi-thread performance",
+      "category": "cpu",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 35,
+      "metrics": {
+        "int_rate": "Mop/s",
+        "fp_scalar_rate": "MFLOP/s",
+        "vector_rate": "MFLOP/s",
+        "cpu_frequency": "MHz"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "cpu.short_load",
+      "version": "1.0",
+      "name": "Short all-core load",
+      "category": "cpu",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 50,
+      "metrics": {
+        "vector_rate": "MFLOP/s",
+        "cpu_frequency": "MHz"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "cpu.single_thread",
+      "version": "1.0",
+      "name": "Single-thread performance",
+      "category": "cpu",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 65,
+      "metrics": {
+        "int_rate": "Mop/s",
+        "fp_scalar_rate": "MFLOP/s",
+        "vector_rate": "MFLOP/s",
+        "cpu_frequency": "MHz"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "cpu.sustained",
+      "version": "1.0",
+      "name": "Sustained all-core load",
+      "category": "stability",
+      "risk_class": 2,
+      "interactive": false,
+      "expected_runtime_s": 610,
+      "metrics": {
+        "vector_rate": "MFLOP/s",
+        "cpu_frequency": "MHz"
+      },
+      "verified_on_real_hardware": false,
+      "verified_on_devices": []
+    },
+    {
+      "id": "cpu.thread_scaling",
+      "version": "1.0",
+      "name": "Thread scaling",
+      "category": "cpu",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 75,
+      "metrics": {
+        "int_rate": "Mop/s",
+        "fp_scalar_rate": "MFLOP/s",
+        "vector_rate": "MFLOP/s",
+        "cpu_frequency": "MHz"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "display.info",
+      "version": "1.0",
+      "name": "Display capabilities",
+      "category": "display",
+      "risk_class": 0,
+      "interactive": false,
+      "expected_runtime_s": 3,
+      "metrics": {
+        "native_width": "px",
+        "native_height": "px",
+        "max_refresh_rate": "Hz",
+        "pixel_density": "ppi",
+        "diagonal": "inch"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "gpu.capabilities",
+      "version": "1.0",
+      "name": "Graphics and accelerator capabilities",
+      "category": "gpu",
+      "risk_class": 0,
+      "interactive": false,
+      "expected_runtime_s": 3,
+      "metrics": {},
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "gpu.vulkan_enumeration",
+      "version": "1.0",
+      "name": "Vulkan device enumeration",
+      "category": "gpu",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 5,
+      "metrics": {
+        "vulkan_devices": "1"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "manual.camera",
+      "version": "1.0",
+      "name": "Camera check",
+      "category": "peripheral",
+      "risk_class": 3,
+      "interactive": true,
+      "expected_runtime_s": 60,
+      "metrics": {},
+      "verified_on_real_hardware": false,
+      "verified_on_devices": []
+    },
+    {
+      "id": "manual.display_visual",
+      "version": "1.0",
+      "name": "Visual display check",
+      "category": "display",
+      "risk_class": 3,
+      "interactive": true,
+      "expected_runtime_s": 120,
+      "metrics": {},
+      "verified_on_real_hardware": false,
+      "verified_on_devices": []
+    },
+    {
+      "id": "manual.dock_hotplug",
+      "version": "1.0",
+      "name": "Dock hot-plug",
+      "category": "dock",
+      "risk_class": 3,
+      "interactive": true,
+      "expected_runtime_s": 180,
+      "metrics": {},
+      "verified_on_real_hardware": false,
+      "verified_on_devices": []
+    },
+    {
+      "id": "manual.input_devices",
+      "version": "1.0",
+      "name": "Input devices and function keys",
+      "category": "linux_compatibility",
+      "risk_class": 3,
+      "interactive": true,
+      "expected_runtime_s": 120,
+      "metrics": {},
+      "verified_on_real_hardware": false,
+      "verified_on_devices": []
+    },
+    {
+      "id": "manual.microphone_recording",
+      "version": "1.0",
+      "name": "Microphone recording analysis",
+      "category": "audio",
+      "risk_class": 3,
+      "interactive": true,
+      "expected_runtime_s": 40,
+      "metrics": {},
+      "verified_on_real_hardware": false,
+      "verified_on_devices": []
+    },
+    {
+      "id": "manual.suspend_resume",
+      "version": "1.0",
+      "name": "Suspend and resume",
+      "category": "linux_compatibility",
+      "risk_class": 3,
+      "interactive": true,
+      "expected_runtime_s": 180,
+      "metrics": {},
+      "verified_on_real_hardware": false,
+      "verified_on_devices": []
+    },
+    {
+      "id": "math.eigen",
+      "version": "1.1",
+      "name": "Symmetric eigenproblem",
+      "category": "scientific",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 20,
+      "metrics": {
+        "eigh_time": "s"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "math.fft",
+      "version": "1.1",
+      "name": "Fourier transforms",
+      "category": "scientific",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 15,
+      "metrics": {
+        "fft_time": "ms"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "math.linear_solve",
+      "version": "1.1",
+      "name": "Linear systems",
+      "category": "scientific",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 15,
+      "metrics": {
+        "solve_time": "s"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "math.matmul",
+      "version": "1.1",
+      "name": "Dense matrix multiplication",
+      "category": "scientific",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 20,
+      "metrics": {
+        "gflops": "GFLOP/s"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "math.monte_carlo",
+      "version": "1.1",
+      "name": "Monte Carlo simulation",
+      "category": "scientific",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 15,
+      "metrics": {
+        "samples_per_second": "Msample/s"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "math.ode",
+      "version": "1.1",
+      "name": "Differential equations",
+      "category": "scientific",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 10,
+      "metrics": {
+        "solve_time": "ms"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "math.optimization",
+      "version": "1.1",
+      "name": "Numerical optimisation",
+      "category": "scientific",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 10,
+      "metrics": {
+        "solve_time": "ms"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "math.quadrature",
+      "version": "1.1",
+      "name": "Numerical integration",
+      "category": "scientific",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 10,
+      "metrics": {
+        "batch_time": "ms"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "math.sparse",
+      "version": "1.1",
+      "name": "Sparse linear algebra",
+      "category": "scientific",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 20,
+      "metrics": {
+        "cg_time": "s",
+        "cg_iterations": "1"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "math.symbolic",
+      "version": "1.1",
+      "name": "Symbolic computation",
+      "category": "scientific",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 20,
+      "metrics": {
+        "expand_time": "s",
+        "factor_time": "s",
+        "integrate_time": "s"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "math.thread_scaling",
+      "version": "1.1",
+      "name": "Parallel linear algebra scaling",
+      "category": "scientific",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 25,
+      "metrics": {
+        "gflops": "GFLOP/s"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "memory.bandwidth",
+      "version": "1.1",
+      "name": "Memory bandwidth",
+      "category": "memory",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 25,
+      "metrics": {
+        "copy_bandwidth": "MB/s",
+        "triad_bandwidth": "MB/s"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "memory.integrity",
+      "version": "1.0",
+      "name": "Memory pattern verification",
+      "category": "stability",
+      "risk_class": 2,
+      "interactive": false,
+      "expected_runtime_s": 180,
+      "metrics": {},
+      "verified_on_real_hardware": false,
+      "verified_on_devices": []
+    },
+    {
+      "id": "memory.latency",
+      "version": "1.1",
+      "name": "Memory hierarchy latency",
+      "category": "memory",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 50,
+      "metrics": {
+        "load_latency": "ns",
+        "cpu_frequency": "MHz"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "network.gateway_latency",
+      "version": "1.0",
+      "name": "Local gateway latency",
+      "category": "network",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 10,
+      "metrics": {
+        "round_trip_time": "ms",
+        "packet_loss": "%"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "network.status",
+      "version": "1.0",
+      "name": "Network link status",
+      "category": "network",
+      "risk_class": 0,
+      "interactive": false,
+      "expected_runtime_s": 5,
+      "metrics": {
+        "wifi_signal": "dBm",
+        "wifi_tx_bitrate": "Mbit/s",
+        "wifi_frequency": "MHz"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "power.configuration",
+      "version": "1.0",
+      "name": "Power and performance configuration",
+      "category": "energy",
+      "risk_class": 0,
+      "interactive": false,
+      "expected_runtime_s": 2,
+      "metrics": {
+        "cpu_frequency_limit": "MHz"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "power.idle",
+      "version": "1.1",
+      "name": "Baseline power and temperature",
+      "category": "energy",
+      "risk_class": 0,
+      "interactive": false,
+      "expected_runtime_s": 42,
+      "metrics": {
+        "package_power": "W",
+        "cpu_temperature": "degC",
+        "fan_speed": "rpm",
+        "battery_discharge_power": "W"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "power.load_efficiency",
+      "version": "1.0",
+      "name": "Power and efficiency under defined load",
+      "category": "energy",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 30,
+      "metrics": {
+        "vector_rate": "MFLOP/s",
+        "package_power": "W",
+        "flops_per_joule": "MFLOP/J"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "session.wayland_sway",
+      "version": "1.0",
+      "name": "Wayland and Sway integration",
+      "category": "linux_compatibility",
+      "risk_class": 0,
+      "interactive": false,
+      "expected_runtime_s": 3,
+      "metrics": {},
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "storage.file_io",
+      "version": "1.0",
+      "name": "File system throughput and latency",
+      "category": "storage",
+      "risk_class": 1,
+      "interactive": false,
+      "expected_runtime_s": 45,
+      "metrics": {
+        "sequential_write": "MB/s",
+        "sequential_read": "MB/s",
+        "random_read_latency": "us",
+        "random_read_iops": "IOPS",
+        "random_write_sync_latency": "us"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    },
+    {
+      "id": "storage.health",
+      "version": "1.0",
+      "name": "Drive health (SMART)",
+      "category": "storage",
+      "risk_class": 0,
+      "interactive": false,
+      "expected_runtime_s": 5,
+      "metrics": {
+        "drive_temperature": "degC",
+        "percentage_used": "%",
+        "available_spare": "%",
+        "media_errors": "1",
+        "power_on_hours": "h",
+        "unsafe_shutdowns": "1",
+        "data_written": "TB"
+      },
+      "verified_on_real_hardware": true,
+      "verified_on_devices": [
+        "asus-zenbook-s16-um5606wa"
+      ]
+    }
+  ],
+  "test_modules_verified": [
+    "audio.config",
+    "battery.health",
+    "compat.kernel_log",
+    "compat.linux",
+    "cpu.compile",
+    "cpu.multi_thread",
+    "cpu.short_load",
+    "cpu.single_thread",
+    "cpu.thread_scaling",
+    "display.info",
+    "gpu.capabilities",
+    "gpu.vulkan_enumeration",
+    "math.eigen",
+    "math.fft",
+    "math.linear_solve",
+    "math.matmul",
+    "math.monte_carlo",
+    "math.ode",
+    "math.optimization",
+    "math.quadrature",
+    "math.sparse",
+    "math.symbolic",
+    "math.thread_scaling",
+    "memory.bandwidth",
+    "memory.latency",
+    "network.gateway_latency",
+    "network.status",
+    "power.configuration",
+    "power.idle",
+    "power.load_efficiency",
+    "session.wayland_sway",
+    "storage.file_io",
+    "storage.health"
+  ],
+  "test_modules_implemented_not_verified": [
+    "cpu.sustained",
+    "manual.camera",
+    "manual.display_visual",
+    "manual.dock_hotplug",
+    "manual.input_devices",
+    "manual.microphone_recording",
+    "manual.suspend_resume",
+    "memory.integrity"
+  ],
+  "profiles": [
+    {
+      "name": "ai",
+      "description": "Local AI hardware and compute backends (capability detection only, no downloads).",
+      "tests": [
+        "power.configuration",
+        "gpu.capabilities",
+        "gpu.vulkan_enumeration",
+        "math.matmul"
+      ]
+    },
+    {
+      "name": "desktop",
+      "description": "Performance, components, stability and energy behaviour.",
+      "tests": [
+        "power.configuration",
+        "compat.linux",
+        "compat.kernel_log",
+        "storage.health",
+        "gpu.capabilities",
+        "gpu.vulkan_enumeration",
+        "power.idle",
+        "cpu.single_thread",
+        "cpu.multi_thread",
+        "cpu.thread_scaling",
+        "cpu.compile",
+        "cpu.short_load",
+        "memory.bandwidth",
+        "memory.latency",
+        "storage.file_io",
+        "power.load_efficiency",
+        "cpu.sustained"
+      ]
+    },
+    {
+      "name": "display",
+      "description": "Display properties and guided visual checks.",
+      "tests": [
+        "display.info",
+        "session.wayland_sway",
+        "manual.display_visual"
+      ]
+    },
+    {
+      "name": "docking",
+      "description": "USB, display, network, audio and hot-plug.",
+      "tests": [
+        "compat.linux",
+        "display.info",
+        "network.status",
+        "audio.config",
+        "manual.dock_hotplug"
+      ]
+    },
+    {
+      "name": "laptop",
+      "description": "CPU, GPU, memory, storage, battery, Linux compatibility and temperature.",
+      "tests": [
+        "power.configuration",
+        "compat.linux",
+        "compat.kernel_log",
+        "session.wayland_sway",
+        "display.info",
+        "battery.health",
+        "storage.health",
+        "audio.config",
+        "network.status",
+        "gpu.capabilities",
+        "power.idle",
+        "gpu.vulkan_enumeration",
+        "network.gateway_latency",
+        "cpu.single_thread",
+        "cpu.multi_thread",
+        "cpu.thread_scaling",
+        "cpu.compile",
+        "cpu.short_load",
+        "memory.bandwidth",
+        "memory.latency",
+        "storage.file_io",
+        "power.load_efficiency"
+      ]
+    },
+    {
+      "name": "linux-compatibility",
+      "description": "Drivers, Wayland, Sway and device functionality.",
+      "tests": [
+        "power.configuration",
+        "compat.linux",
+        "compat.kernel_log",
+        "session.wayland_sway",
+        "display.info",
+        "battery.health",
+        "storage.health",
+        "audio.config",
+        "network.status",
+        "gpu.capabilities",
+        "gpu.vulkan_enumeration",
+        "network.gateway_latency",
+        "manual.input_devices",
+        "manual.suspend_resume",
+        "manual.camera"
+      ]
+    },
+    {
+      "name": "manufacturer",
+      "description": "Template for a product evaluation; copy and adapt for a specific product.",
+      "tests": [
+        "power.configuration",
+        "compat.linux",
+        "compat.kernel_log",
+        "session.wayland_sway",
+        "display.info",
+        "battery.health",
+        "storage.health",
+        "audio.config",
+        "network.status",
+        "gpu.capabilities",
+        "power.idle",
+        "gpu.vulkan_enumeration",
+        "network.gateway_latency",
+        "cpu.single_thread",
+        "cpu.multi_thread",
+        "cpu.thread_scaling",
+        "cpu.compile",
+        "cpu.short_load",
+        "memory.bandwidth",
+        "memory.latency",
+        "storage.file_io",
+        "power.load_efficiency",
+        "math.matmul",
+        "math.linear_solve",
+        "math.eigen",
+        "math.fft",
+        "math.sparse",
+        "math.quadrature",
+        "math.monte_carlo",
+        "math.optimization",
+        "math.ode",
+        "math.symbolic",
+        "math.thread_scaling"
+      ]
+    },
+    {
+      "name": "quick",
+      "description": "Inventory and short low-risk basic tests.",
+      "tests": [
+        "power.configuration",
+        "compat.linux",
+        "gpu.capabilities",
+        "battery.health",
+        "display.info",
+        "cpu.single_thread",
+        "cpu.multi_thread",
+        "memory.bandwidth"
+      ]
+    },
+    {
+      "name": "scientific",
+      "description": "Mathematical and scientific workloads.",
+      "tests": [
+        "power.configuration",
+        "math.matmul",
+        "math.linear_solve",
+        "math.eigen",
+        "math.fft",
+        "math.sparse",
+        "math.quadrature",
+        "math.monte_carlo",
+        "math.optimization",
+        "math.ode",
+        "math.symbolic",
+        "math.thread_scaling"
+      ]
+    },
+    {
+      "name": "stability",
+      "description": "Explicitly authorised longer stability measurements.",
+      "tests": [
+        "power.configuration",
+        "cpu.sustained",
+        "memory.integrity",
+        "compat.kernel_log"
+      ]
+    },
+    {
+      "name": "storage",
+      "description": "Safe storage benchmarks and health information.",
+      "tests": [
+        "storage.health",
+        "storage.file_io"
+      ]
+    }
+  ],
+  "profile_suggestions": {
+    "laptop": [
+      "quick",
+      "laptop",
+      "linux-compatibility",
+      "scientific"
+    ],
+    "desktop": [
+      "quick",
+      "desktop",
+      "scientific"
+    ],
+    "mini_pc": [
+      "quick",
+      "desktop",
+      "linux-compatibility"
+    ],
+    "server": [
+      "quick",
+      "scientific",
+      "storage"
+    ],
+    "single_board_computer": [
+      "quick",
+      "scientific"
+    ],
+    "dock": [
+      "docking"
+    ],
+    "monitor": [
+      "display"
+    ],
+    "storage": [
+      "storage"
+    ]
+  },
+  "status_definitions": {
+    "implemented": "code exists and is covered by automated software tests",
+    "experimental": "generic code path exists but was never exercised on such hardware",
+    "planned": "not available",
+    "verified": "derived only from successful runs on real hardware"
+  },
+  "hardware_categories": [
+    {
+      "category": "laptops (x86-64)",
+      "status": "implemented",
+      "scope": "inventory, CPU, memory, storage, battery, display, audio, network, compatibility"
+    },
+    {
+      "category": "desktop PCs, workstations, mini PCs",
+      "status": "experimental",
+      "scope": "same code paths as laptops; battery tests report 'unsupported'"
+    },
+    {
+      "category": "servers and headless systems",
+      "status": "experimental",
+      "scope": "inventory and compute tests; session and display tests report 'unsupported'"
+    },
+    {
+      "category": "single-board computers, ARM and RISC-V systems",
+      "status": "experimental",
+      "scope": "device-tree identification and portable C kernels; not yet run on such hardware"
+    },
+    {
+      "category": "integrated and dedicated GPUs",
+      "status": "experimental",
+      "scope": "driver, OpenGL and Vulkan enumeration only; no rendering or compute benchmarks"
+    },
+    {
+      "category": "NPUs and AI accelerators",
+      "status": "experimental",
+      "scope": "detection of device, driver and firmware only; no inference workloads"
+    },
+    {
+      "category": "NVMe SSDs",
+      "status": "implemented",
+      "scope": "SMART health via UDisks2, file-level I/O"
+    },
+    {
+      "category": "SATA SSDs, hard disks, USB storage",
+      "status": "experimental",
+      "scope": "file-level I/O only; no SMART read-out"
+    },
+    {
+      "category": "internal displays",
+      "status": "implemented",
+      "scope": "EDID, modes, scaling; guided visual checks; no photometric measurement"
+    },
+    {
+      "category": "external monitors",
+      "status": "experimental",
+      "scope": "same code path as internal panels"
+    },
+    {
+      "category": "Wi-Fi and Ethernet adapters",
+      "status": "implemented",
+      "scope": "driver and link status, local gateway latency; no throughput test"
+    },
+    {
+      "category": "audio codecs and microphones",
+      "status": "implemented",
+      "scope": "configuration diagnostics, WAV level analysis; consent-based recording"
+    },
+    {
+      "category": "docking stations, USB4 and Thunderbolt devices",
+      "status": "experimental",
+      "scope": "guided hot-plug comparison of device sets"
+    },
+    {
+      "category": "keyboards, pointing devices, cameras",
+      "status": "experimental",
+      "scope": "detection plus guided manual checks"
+    },
+    {
+      "category": "Bluetooth devices",
+      "status": "planned",
+      "scope": "only controller detection today"
+    },
+    {
+      "category": "local AI inference and GPU compute benchmarks",
+      "status": "planned",
+      "scope": "-"
+    },
+    {
+      "category": "NAS systems, routers, access points, switches",
+      "status": "planned",
+      "scope": "-"
+    },
+    {
+      "category": "smartphones, tablets, e-ink readers",
+      "status": "planned",
+      "scope": "needs an adb adapter"
+    },
+    {
+      "category": "XR devices, robotics, 3D printers, IoT, wearables",
+      "status": "planned",
+      "scope": "-"
+    },
+    {
+      "category": "external power meters and colorimeters",
+      "status": "planned",
+      "scope": "data model distinguishes provenance already"
+    },
+    {
+      "category": "operating systems other than Linux",
+      "status": "planned",
+      "scope": "-"
+    }
+  ],
+  "must_not_claim": [
+    "photometric display measurements (luminance, contrast, gamut, Delta E)",
+    "wall-power or battery-runtime measurements",
+    "GPU rendering, GPU compute or AI inference benchmarks",
+    "acoustic or microphone quality ratings",
+    "long-term reliability results",
+    "any existing manufacturer partnership, sponsorship or endorsement",
+    "any result for hardware that is not listed as evaluated"
+  ],
+  "known_limitations": [
+    "Linux only; primary platform Fedora. Other distributions are untested.",
+    "No external measuring instruments are supported yet.",
+    "GPU, NPU and AI support is limited to detection and enumeration.",
+    "Guided manual tests exist but were not executed in any stored evaluation unless listed.",
+    "All evaluated devices so far: see the portfolio index; results apply to single units."
+  ]
+}

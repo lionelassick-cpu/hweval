@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: System libraries for PDF rendering and PDF checks
+        run: sudo apt-get update && sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 poppler-utils
+      - name: Install
+        run: pip install -e '.[science,pdf,dev]'
+      - name: Lint
+        run: |
+          ruff check src tests scripts
+          ruff format --check src tests scripts
+      - name: Type check
+        run: mypy
+      - name: Software tests (synthetic fixtures only, no hardware measurements)
+        run: pytest
+      - name: Schema is up to date
+        run: |
+          python scripts/export_schemas.py
+          git diff --exit-code schemas/
+      # CI runners are virtual machines. Nothing produced here is a hardware measurement,
+      # and no evaluation data is uploaded or published by this workflow.

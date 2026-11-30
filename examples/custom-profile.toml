@@ -1,0 +1,58 @@
+name = "custom-example"
+description = "Example of a custom profile: a test list with parameter overrides (short runs)."
+tests = ["power.idle", "network.gateway_latency", "cpu.multi_thread", "cpu.thread_scaling", "cpu.compile", "cpu.short_load",
+  "memory.bandwidth", "memory.latency", "storage.file_io", "power.load_efficiency",
+  "math.matmul", "math.linear_solve", "math.eigen", "math.fft", "math.sparse", "math.quadrature", "math.monte_carlo",
+  "math.optimization", "math.ode", "math.symbolic", "math.thread_scaling"]
+[parameters."power.idle"]
+duration_s = 3.0
+[parameters."network.gateway_latency"]
+count = 5
+[parameters."cpu.multi_thread"]
+seconds = 0.3
+repetitions = 3
+warmup_s = 0.5
+[parameters."cpu.thread_scaling"]
+seconds = 0.2
+repetitions = 3
+warmup_s = 0.3
+[parameters."cpu.compile"]
+units = 8
+repetitions = 2
+[parameters."cpu.short_load"]
+window_s = 1.0
+windows = 4
+[parameters."memory.bandwidth"]
+array_mib = 32
+repetitions = 3
+[parameters."memory.latency"]
+sizes_kib = [16, 4096]
+repetitions = 2
+[parameters."storage.file_io"]
+file_mib = 32
+repetitions = 2
+random_reads = 200
+sync_writes = 20
+[parameters."power.load_efficiency"]
+window_s = 1.0
+windows = 2
+[parameters."math.matmul"]
+sizes = [128, 256]
+repetitions = 3
+[parameters."math.linear_solve"]
+sizes = [300]
+repetitions = 3
+[parameters."math.eigen"]
+sizes = [200]
+repetitions = 3
+[parameters."math.sparse"]
+grids = [60]
+repetitions = 2
+[parameters."math.monte_carlo"]
+samples = 2000000
+repetitions = 2
+[parameters."math.symbolic"]
+repetitions = 1
+[parameters."math.thread_scaling"]
+n = 512
+repetitions = 3

@@ -1,0 +1,723 @@
+{
+  "$defs": {
+    "CompatibilityEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "function": {
+          "title": "Function",
+          "type": "string"
+        },
+        "state": {
+          "$ref": "#/$defs/FunctionState"
+        },
+        "detail": {
+          "title": "Detail",
+          "type": "string"
+        },
+        "method": {
+          "title": "Method",
+          "type": "string"
+        }
+      },
+      "required": [
+        "function",
+        "state",
+        "detail",
+        "method"
+      ],
+      "title": "CompatibilityEntry",
+      "type": "object"
+    },
+    "Disclosure": {
+      "additionalProperties": false,
+      "description": "Never filled in automatically.",
+      "properties": {
+        "acquisition": {
+          "default": "not_declared",
+          "title": "Acquisition",
+          "type": "string"
+        },
+        "publication_restrictions": {
+          "default": "not_declared",
+          "title": "Publication Restrictions",
+          "type": "string"
+        },
+        "conflicts_of_interest": {
+          "default": "not_declared",
+          "title": "Conflicts Of Interest",
+          "type": "string"
+        },
+        "manufacturer_relationship": {
+          "default": "not_declared",
+          "title": "Manufacturer Relationship",
+          "type": "string"
+        },
+        "report_licence": {
+          "default": "not_declared",
+          "title": "Report Licence",
+          "type": "string"
+        }
+      },
+      "title": "Disclosure",
+      "type": "object"
+    },
+    "EvidenceLevel": {
+      "enum": [
+        "observed",
+        "reproduced",
+        "possible_cause",
+        "unconfirmed_hypothesis",
+        "verified_cause",
+        "verified_workaround"
+      ],
+      "title": "EvidenceLevel",
+      "type": "string"
+    },
+    "ExecStatus": {
+      "description": "Status of the test execution - NOT a judgement of the device.",
+      "enum": [
+        "passed",
+        "failed",
+        "completed",
+        "skipped",
+        "unsupported",
+        "inconclusive",
+        "interrupted",
+        "error"
+      ],
+      "title": "ExecStatus",
+      "type": "string"
+    },
+    "Finding": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "component": {
+          "title": "Component",
+          "type": "string"
+        },
+        "evidence_level": {
+          "$ref": "#/$defs/EvidenceLevel"
+        },
+        "severity": {
+          "default": "info",
+          "title": "Severity",
+          "type": "string"
+        },
+        "observed": {
+          "title": "Observed",
+          "type": "string"
+        },
+        "expected": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expected"
+        },
+        "evidence": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "hypotheses": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Hypotheses",
+          "type": "array"
+        },
+        "cause_status": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/EvidenceLevel"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "workaround_status": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/EvidenceLevel"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "reproduction": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Reproduction",
+          "type": "array"
+        },
+        "next_steps": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Next Steps",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "component",
+        "evidence_level",
+        "observed"
+      ],
+      "title": "Finding",
+      "type": "object"
+    },
+    "FunctionState": {
+      "description": "Compatibility ladder: detection never implies function.",
+      "enum": [
+        "detected",
+        "driver_bound",
+        "tested_working",
+        "tested_limited",
+        "tested_failing",
+        "manual_check_required",
+        "no_driver"
+      ],
+      "title": "FunctionState",
+      "type": "string"
+    },
+    "Measurement": {
+      "additionalProperties": false,
+      "properties": {
+        "metric": {
+          "title": "Metric",
+          "type": "string"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        },
+        "samples": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Samples",
+          "type": "array"
+        },
+        "method": {
+          "title": "Method",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "higher_is_better": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Higher Is Better"
+        },
+        "parameters": {
+          "additionalProperties": true,
+          "title": "Parameters",
+          "type": "object"
+        },
+        "statistics": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Statistics"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "limitations": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Limitations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "metric",
+        "unit",
+        "samples",
+        "method",
+        "provenance"
+      ],
+      "title": "Measurement",
+      "type": "object"
+    },
+    "Observation": {
+      "additionalProperties": false,
+      "description": "Human judgement, stored apart from automatically collected data.",
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "topic": {
+          "title": "Topic",
+          "type": "string"
+        },
+        "prompt": {
+          "title": "Prompt",
+          "type": "string"
+        },
+        "answer": {
+          "title": "Answer",
+          "type": "string"
+        },
+        "note": {
+          "default": "",
+          "title": "Note",
+          "type": "string"
+        },
+        "recorded_at": {
+          "title": "Recorded At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "topic",
+        "prompt",
+        "answer"
+      ],
+      "title": "Observation",
+      "type": "object"
+    },
+    "Provenance": {
+      "description": "Origin of a measured value. Values of different provenance are never compared.",
+      "enum": [
+        "timed_workload",
+        "computed_from_result",
+        "os_reported",
+        "internal_sensor",
+        "battery_derived",
+        "external_meter",
+        "software_estimate"
+      ],
+      "title": "Provenance",
+      "type": "string"
+    },
+    "PublicationState": {
+      "enum": [
+        "private",
+        "sanitized",
+        "approved_for_publication",
+        "published"
+      ],
+      "title": "PublicationState",
+      "type": "string"
+    },
+    "RiskClass": {
+      "enum": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": "RiskClass",
+      "type": "integer"
+    },
+    "Statistics": {
+      "additionalProperties": false,
+      "properties": {
+        "n": {
+          "title": "N",
+          "type": "integer"
+        },
+        "mean": {
+          "title": "Mean",
+          "type": "number"
+        },
+        "median": {
+          "title": "Median",
+          "type": "number"
+        },
+        "stdev": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Stdev"
+        },
+        "minimum": {
+          "title": "Minimum",
+          "type": "number"
+        },
+        "maximum": {
+          "title": "Maximum",
+          "type": "number"
+        },
+        "q1": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Q1"
+        },
+        "q3": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Q3"
+        },
+        "ci95_low": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ci95 Low"
+        },
+        "ci95_high": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ci95 High"
+        },
+        "cv_percent": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cv Percent"
+        },
+        "outlier_indices": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Outlier Indices",
+          "type": "array"
+        },
+        "trend_spearman": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Trend Spearman"
+        },
+        "quality_flags": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Quality Flags",
+          "type": "array"
+        }
+      },
+      "required": [
+        "n",
+        "mean",
+        "median",
+        "minimum",
+        "maximum"
+      ],
+      "title": "Statistics",
+      "type": "object"
+    },
+    "TestResult": {
+      "additionalProperties": false,
+      "properties": {
+        "test_id": {
+          "title": "Test Id",
+          "type": "string"
+        },
+        "test_version": {
+          "title": "Test Version",
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/$defs/ExecStatus"
+        },
+        "status_detail": {
+          "default": "",
+          "title": "Status Detail",
+          "type": "string"
+        },
+        "assessment": {
+          "default": "not_assessed",
+          "title": "Assessment",
+          "type": "string"
+        },
+        "risk_class": {
+          "$ref": "#/$defs/RiskClass"
+        },
+        "parameters": {
+          "additionalProperties": true,
+          "title": "Parameters",
+          "type": "object"
+        },
+        "started_at": {
+          "title": "Started At",
+          "type": "string"
+        },
+        "duration_s": {
+          "default": 0.0,
+          "title": "Duration S",
+          "type": "number"
+        },
+        "repetitions": {
+          "default": 0,
+          "title": "Repetitions",
+          "type": "integer"
+        },
+        "measurements": {
+          "items": {
+            "$ref": "#/$defs/Measurement"
+          },
+          "title": "Measurements",
+          "type": "array"
+        },
+        "data": {
+          "additionalProperties": true,
+          "title": "Data",
+          "type": "object"
+        },
+        "compatibility": {
+          "items": {
+            "$ref": "#/$defs/CompatibilityEntry"
+          },
+          "title": "Compatibility",
+          "type": "array"
+        },
+        "findings": {
+          "items": {
+            "$ref": "#/$defs/Finding"
+          },
+          "title": "Findings",
+          "type": "array"
+        },
+        "conditions": {
+          "additionalProperties": true,
+          "title": "Conditions",
+          "type": "object"
+        },
+        "software": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Software",
+          "type": "object"
+        },
+        "errors": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Errors",
+          "type": "array"
+        },
+        "quality_flags": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Quality Flags",
+          "type": "array"
+        },
+        "raw_files": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Raw Files",
+          "type": "array"
+        },
+        "reproduction": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Reproduction",
+          "type": "array"
+        }
+      },
+      "required": [
+        "test_id",
+        "test_version",
+        "status",
+        "risk_class"
+      ],
+      "title": "TestResult",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "evaluation_id": {
+      "title": "Evaluation Id",
+      "type": "string"
+    },
+    "device_id": {
+      "title": "Device Id",
+      "type": "string"
+    },
+    "device_slug": {
+      "title": "Device Slug",
+      "type": "string"
+    },
+    "device_name": {
+      "title": "Device Name",
+      "type": "string"
+    },
+    "device_category": {
+      "title": "Device Category",
+      "type": "string"
+    },
+    "framework_version": {
+      "title": "Framework Version",
+      "type": "string"
+    },
+    "profile": {
+      "title": "Profile",
+      "type": "string"
+    },
+    "created_at": {
+      "title": "Created At",
+      "type": "string"
+    },
+    "finished_at": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Finished At"
+    },
+    "publication_state": {
+      "$ref": "#/$defs/PublicationState",
+      "default": "private"
+    },
+    "synthetic": {
+      "default": false,
+      "title": "Synthetic",
+      "type": "boolean"
+    },
+    "inventory": {
+      "additionalProperties": true,
+      "title": "Inventory",
+      "type": "object"
+    },
+    "capabilities": {
+      "additionalProperties": true,
+      "title": "Capabilities",
+      "type": "object"
+    },
+    "environment": {
+      "additionalProperties": true,
+      "title": "Environment",
+      "type": "object"
+    },
+    "planned_tests": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Planned Tests",
+      "type": "array"
+    },
+    "skipped": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Skipped",
+      "type": "object"
+    },
+    "results": {
+      "items": {
+        "$ref": "#/$defs/TestResult"
+      },
+      "title": "Results",
+      "type": "array"
+    },
+    "observations": {
+      "items": {
+        "$ref": "#/$defs/Observation"
+      },
+      "title": "Observations",
+      "type": "array"
+    },
+    "disclosure": {
+      "$ref": "#/$defs/Disclosure"
+    }
+  },
+  "required": [
+    "evaluation_id",
+    "device_id",
+    "device_slug",
+    "device_name",
+    "device_category",
+    "framework_version",
+    "profile"
+  ],
+  "title": "Evaluation",
+  "type": "object"
+}

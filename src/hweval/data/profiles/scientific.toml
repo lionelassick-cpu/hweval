@@ -1,0 +1,16 @@
+name = "scientific"
+description = "Mathematical and scientific workloads."
+tests = [
+  "power.configuration",
+  "math.matmul",
+  "math.linear_solve",
+  "math.eigen",
+  "math.fft",
+  "math.sparse",
+  "math.quadrature",
+  "math.monte_carlo",
+  "math.optimization",
+  "math.ode",
+  "math.symbolic",
+  "math.thread_scaling",
+]

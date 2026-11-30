@@ -1,0 +1,7 @@
+name = "display"
+description = "Display properties and guided visual checks."
+tests = [
+  "display.info",
+  "session.wayland_sway",
+  "manual.display_visual",
+]

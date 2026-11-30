@@ -1,0 +1,8 @@
+name = "stability"
+description = "Explicitly authorised longer stability measurements."
+tests = [
+  "power.configuration",
+  "cpu.sustained",
+  "memory.integrity",
+  "compat.kernel_log",
+]

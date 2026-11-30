@@ -1,0 +1,428 @@
+{
+  "evaluation_id": "20261130T003741Z-237139",
+  "device": "ASUS ZenBook S 16 UM5606WA",
+  "framework_version": "0.1.0",
+  "capabilities": {
+    "os.linux": {
+      "status": "supported",
+      "detail": ""
+    },
+    "cpu": {
+      "status": "supported",
+      "detail": ""
+    },
+    "memory": {
+      "status": "supported",
+      "detail": ""
+    },
+    "compiler.c": {
+      "status": "supported",
+      "detail": ""
+    },
+    "python.numpy": {
+      "status": "supported",
+      "detail": ""
+    },
+    "python.scipy": {
+      "status": "supported",
+      "detail": ""
+    },
+    "python.sympy": {
+      "status": "supported",
+      "detail": ""
+    },
+    "python.threadpoolctl": {
+      "status": "supported",
+      "detail": ""
+    },
+    "battery": {
+      "status": "supported",
+      "detail": ""
+    },
+    "battery.discharge_power": {
+      "status": "not_measurable",
+      "detail": "battery is not discharging (external power)"
+    },
+    "sensor.cpu_temperature": {
+      "status": "supported",
+      "detail": ""
+    },
+    "sensor.package_power": {
+      "status": "supported",
+      "detail": ""
+    },
+    "sensor.rapl": {
+      "status": "permission_denied",
+      "detail": "energy_uj not readable without elevated rights"
+    },
+    "gpu": {
+      "status": "supported",
+      "detail": ""
+    },
+    "gpu.vulkan_loader": {
+      "status": "supported",
+      "detail": ""
+    },
+    "npu": {
+      "status": "supported",
+      "detail": ""
+    },
+    "npu.runtime": {
+      "status": "missing_dependency",
+      "detail": "program 'xrt-smi' not found"
+    },
+    "display": {
+      "status": "supported",
+      "detail": ""
+    },
+    "sway": {
+      "status": "supported",
+      "detail": ""
+    },
+    "audio": {
+      "status": "supported",
+      "detail": ""
+    },
+    "audio.capture": {
+      "status": "supported",
+      "detail": ""
+    },
+    "tool.amixer": {
+      "status": "supported",
+      "detail": ""
+    },
+    "network": {
+      "status": "supported",
+      "detail": ""
+    },
+    "tool.ping": {
+      "status": "supported",
+      "detail": ""
+    },
+    "tool.journalctl": {
+      "status": "supported",
+      "detail": ""
+    },
+    "tool.busctl": {
+      "status": "supported",
+      "detail": ""
+    },
+    "storage.block_device": {
+      "status": "supported",
+      "detail": ""
+    },
+    "bluetooth": {
+      "status": "supported",
+      "detail": ""
+    },
+    "camera": {
+      "status": "supported",
+      "detail": ""
+    }
+  },
+  "tests_completed_on_this_device": [
+    "power.configuration",
+    "compat.linux",
+    "compat.kernel_log",
+    "session.wayland_sway",
+    "display.info",
+    "battery.health",
+    "storage.health",
+    "network.status",
+    "gpu.capabilities",
+    "power.idle",
+    "gpu.vulkan_enumeration",
+    "network.gateway_latency",
+    "cpu.single_thread",
+    "cpu.multi_thread",
+    "cpu.thread_scaling",
+    "cpu.compile",
+    "cpu.short_load",
+    "memory.bandwidth",
+    "memory.latency",
+    "storage.file_io",
+    "power.load_efficiency",
+    "math.matmul",
+    "math.linear_solve",
+    "math.eigen",
+    "math.fft",
+    "math.sparse",
+    "math.quadrature",
+    "math.monte_carlo",
+    "math.optimization",
+    "math.ode",
+    "math.symbolic",
+    "math.thread_scaling",
+    "audio.config"
+  ],
+  "tests_without_usable_result": {},
+  "tests_not_executed": {},
+  "compatibility": [
+    {
+      "function": "Micron Technology Inc 2400 NVMe SSD (DRAM-less)",
+      "state": "driver_bound",
+      "detail": "PCI 1344:5413, class 0108, driver nvme",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Genesys Logic, Inc GL9755 SD Host Controller",
+      "state": "driver_bound",
+      "detail": "PCI 17a0:9755, class 0805, driver sdhci-pci",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "MEDIATEK Corp. MT7925 802.11be 160MHz 2x2 PCIe Wireless Network Adapter [Filogic 360]",
+      "state": "driver_bound",
+      "detail": "PCI 14c3:7925, class 0280, driver mt7925e",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Advanced Micro Devices, Inc. [AMD/ATI] Strix [Radeon 880M / 890M]",
+      "state": "driver_bound",
+      "detail": "PCI 1002:150e, class 0380, driver amdgpu",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Advanced Micro Devices, Inc. [AMD/ATI] Radeon High Definition Audio Controller",
+      "state": "driver_bound",
+      "detail": "PCI 1002:1640, class 0403, driver snd_hda_intel",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Advanced Micro Devices, Inc. [AMD] Strix/Krackan/Strix Halo CCP/ASP",
+      "state": "driver_bound",
+      "detail": "PCI 1022:17e0, class 1080, driver ccp",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Advanced Micro Devices, Inc. [AMD] Strix USB 3.1 xHCI",
+      "state": "driver_bound",
+      "detail": "PCI 1022:151e, class 0c03, driver xhci_hcd",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Advanced Micro Devices, Inc. [AMD] Audio Coprocessor",
+      "state": "driver_bound",
+      "detail": "PCI 1022:15e2, class 0480, driver snd_acp_pci",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Advanced Micro Devices, Inc. [AMD] Ryzen HD Audio Controller",
+      "state": "driver_bound",
+      "detail": "PCI 1022:15e3, class 0403, driver snd_hda_intel",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Advanced Micro Devices, Inc. [AMD] Sensor Fusion Hub",
+      "state": "driver_bound",
+      "detail": "PCI 1022:164a, class 1180, driver pcie_mp2_amd",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Advanced Micro Devices, Inc. [AMD] Strix/Krackan/Krackan2/Strix Halo Neural Processing Unit",
+      "state": "driver_bound",
+      "detail": "PCI 1022:17f0, class 1180, driver amdxdna",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Advanced Micro Devices, Inc. [AMD] Strix USB 3.1 xHCI",
+      "state": "driver_bound",
+      "detail": "PCI 1022:151f, class 0c03, driver xhci_hcd",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Advanced Micro Devices, Inc. [AMD] Strix USB 3.1 xHCI",
+      "state": "driver_bound",
+      "detail": "PCI 1022:151a, class 0c03, driver xhci_hcd",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Advanced Micro Devices, Inc. [AMD] Strix USB 3.1 xHCI",
+      "state": "driver_bound",
+      "detail": "PCI 1022:151b, class 0c03, driver xhci_hcd",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Advanced Micro Devices, Inc. [AMD] Strix USB4/Thunderbolt NHI controller #1",
+      "state": "driver_bound",
+      "detail": "PCI 1022:151c, class 0c03, driver thunderbolt",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Advanced Micro Devices, Inc. [AMD] Strix USB4/Thunderbolt NHI controller #2",
+      "state": "driver_bound",
+      "detail": "PCI 1022:151d, class 0c03, driver thunderbolt",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Advanced Micro Devices, Inc. [AMD] FCH SMBus Controller",
+      "state": "driver_bound",
+      "detail": "PCI 1022:790b, class 0c05, driver piix4_smbus",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "USB device 3277:0059",
+      "state": "driver_bound",
+      "detail": "interfaces bound to: usbhid, uvcvideo (user-space drivers possible)",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "USB device 13d3:3608",
+      "state": "driver_bound",
+      "detail": "interfaces bound to: btusb (user-space drivers possible)",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "battery status reporting",
+      "state": "tested_working",
+      "detail": "status 'Not charging' readable",
+      "method": "sysfs read-out",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "temperature and fan sensors",
+      "state": "tested_limited",
+      "detail": "10 hwmon chips deliver values; accuracy not verified",
+      "method": "hwmon read-out",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "backlight control",
+      "state": "manual_check_required",
+      "detail": "interface amdgpu_bl1 present; brightness was not changed",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "touchpad",
+      "state": "manual_check_required",
+      "detail": "ASUF1209:00 2808:0219 Touchpad registered",
+      "method": "evdev list",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Bluetooth",
+      "state": "manual_check_required",
+      "detail": "controller present; radio is blocked by rfkill, function not tested",
+      "method": "sysfs, rfkill",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "camera",
+      "state": "manual_check_required",
+      "detail": "V4L2 nodes present; no image was captured",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "USB4 / Thunderbolt",
+      "state": "manual_check_required",
+      "detail": "host routers registered; no external device was connected during the test",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "suspend",
+      "state": "manual_check_required",
+      "detail": "kernel offers freeze, mem, disk; mode [s2idle]; not triggered by this test",
+      "method": "sysfs",
+      "source_test": "compat.linux"
+    },
+    {
+      "function": "Wayland session",
+      "state": "tested_limited",
+      "detail": "session running (sway)",
+      "method": "environment",
+      "source_test": "session.wayland_sway"
+    },
+    {
+      "function": "Sway IPC",
+      "state": "tested_working",
+      "detail": "output query answered, Sway 1.11",
+      "method": "swaymsg -t get_outputs",
+      "source_test": "session.wayland_sway"
+    },
+    {
+      "function": "output eDP-1 mode and scaling",
+      "state": "tested_limited",
+      "detail": "2880x1800 @ 120.00 Hz, scale 2.0 is active; visual correctness not assessed",
+      "method": "compositor report",
+      "source_test": "session.wayland_sway"
+    },
+    {
+      "function": "wifi (mt7925e)",
+      "state": "tested_limited",
+      "detail": "link is up; throughput and roaming not tested",
+      "method": "sysfs link state",
+      "source_test": "network.status"
+    },
+    {
+      "function": "graphics driver (1002:150e)",
+      "state": "driver_bound",
+      "detail": "kernel driver: amdgpu",
+      "method": "sysfs",
+      "source_test": "gpu.capabilities"
+    },
+    {
+      "function": "OpenGL acceleration",
+      "state": "tested_limited",
+      "detail": "context created on AMD Radeon 880M Graphics (radeonsi, strix1, ACO, DRM 3.64, 7.3.5-200.fc44.x86_64); rendering not exercised",
+      "method": "glxinfo -B",
+      "source_test": "gpu.capabilities"
+    },
+    {
+      "function": "GPU compute (OpenCL / ROCm / CUDA)",
+      "state": "detected",
+      "detail": "kfd node: True; user-space tooling found: none; no compute workload executed",
+      "method": "file and program presence",
+      "source_test": "gpu.capabilities"
+    },
+    {
+      "function": "NPU / accelerator (NPU Strix)",
+      "state": "driver_bound",
+      "detail": "driver amdxdna, firmware 1.1.2.64; user-space runtime: none found; no inference executed",
+      "method": "sysfs accel class",
+      "source_test": "gpu.capabilities"
+    },
+    {
+      "function": "Vulkan",
+      "state": "tested_limited",
+      "detail": "enumeration works; rendering and compute were not exercised",
+      "method": "instance creation and device enumeration",
+      "source_test": "gpu.vulkan_enumeration"
+    },
+    {
+      "function": "audio playback",
+      "state": "manual_check_required",
+      "detail": "devices and driver present; audible output was not verified",
+      "method": "configuration read-out",
+      "source_test": "audio.config"
+    },
+    {
+      "function": "microphone capture",
+      "state": "manual_check_required",
+      "detail": "capture path present; no recording was made",
+      "method": "configuration read-out",
+      "source_test": "audio.config"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+name = "docking"
+description = "USB, display, network, audio and hot-plug."
+tests = [
+  "compat.linux",
+  "display.info",
+  "network.status",
+  "audio.config",
+  "manual.dock_hotplug",
+]

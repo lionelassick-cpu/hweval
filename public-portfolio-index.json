@@ -1,0 +1,240 @@
+{
+  "project": "hweval – Open Hardware Evaluation Framework",
+  "framework_version": "0.1.0",
+  "generated_at": "2026-11-30T01:51:04+00:00",
+  "usage_policy": "Only entries with approved_for_publication = true may be shared outside this machine. Entries in state 'sanitized' are redacted local exports awaiting the owner's approval.",
+  "evaluated_devices": [
+    {
+      "device": "ASUS ZenBook S 16 UM5606WA",
+      "slug": "asus-zenbook-s16-um5606wa",
+      "category": "laptop",
+      "evaluation_id": "20261130T003741Z-237139",
+      "finished_at": "2026-11-30T01:12:48+00:00",
+      "framework_version": "0.1.0",
+      "profile": "manufacturer",
+      "publication_state": "approved_for_publication",
+      "approved_for_publication": true,
+      "disclosure": {
+        "acquisition": "not_declared",
+        "publication_restrictions": "not_declared",
+        "conflicts_of_interest": "not_declared",
+        "manufacturer_relationship": "not_declared",
+        "report_licence": "CC BY 4.0, © 2026 lionelassick"
+      },
+      "conditions": {
+        "kernel": "7.3.5-200.fc44.x86_64",
+        "firmware_version": "UM5606WA.321",
+        "on_ac_power": true,
+        "platform_profile": "quiet",
+        "tuned_profile": "powersave",
+        "governor": "powersave",
+        "energy_performance_preference": "power",
+        "boost_enabled": false,
+        "distribution": "Fedora Linux",
+        "version": "44",
+        "desktop": "sway",
+        "sway_version": "1.11"
+      },
+      "tests_completed": [
+        "power.configuration",
+        "compat.linux",
+        "compat.kernel_log",
+        "session.wayland_sway",
+        "display.info",
+        "battery.health",
+        "storage.health",
+        "network.status",
+        "gpu.capabilities",
+        "power.idle",
+        "gpu.vulkan_enumeration",
+        "network.gateway_latency",
+        "cpu.single_thread",
+        "cpu.multi_thread",
+        "cpu.thread_scaling",
+        "cpu.compile",
+        "cpu.short_load",
+        "memory.bandwidth",
+        "memory.latency",
+        "storage.file_io",
+        "power.load_efficiency",
+        "math.matmul",
+        "math.linear_solve",
+        "math.eigen",
+        "math.fft",
+        "math.sparse",
+        "math.quadrature",
+        "math.monte_carlo",
+        "math.optimization",
+        "math.ode",
+        "math.symbolic",
+        "math.thread_scaling",
+        "audio.config"
+      ],
+      "reports": {
+        "reference_report": "reports/public/asus-zenbook-s16-um5606wa/REFERENCE_REPORT.md",
+        "html": "reports/public/asus-zenbook-s16-um5606wa/report.html",
+        "manufacturer_summary": "reports/public/asus-zenbook-s16-um5606wa/manufacturer-summary.md",
+        "benchmark_summary": "reports/public/asus-zenbook-s16-um5606wa/benchmark-summary.json",
+        "capabilities": "reports/public/asus-zenbook-s16-um5606wa/capabilities.json",
+        "reproduction": "reports/public/asus-zenbook-s16-um5606wa/reproduction.md",
+        "manifest": "reports/public/asus-zenbook-s16-um5606wa/evaluation-manifest.json"
+      },
+      "findings": [
+        {
+          "id": "power-frequency-limited",
+          "title": "cpufreq reports a frequency limit well below the hardware maximum",
+          "component": "cpu power management",
+          "severity": "minor",
+          "evidence_level": "observed",
+          "cause_status": "possible_cause",
+          "source_test": "power.configuration"
+        },
+        {
+          "id": "cpu-vulnerability-unmitigated",
+          "title": "Kernel reports a CPU vulnerability as not mitigated",
+          "component": "cpu microcode / firmware",
+          "severity": "minor",
+          "evidence_level": "observed",
+          "cause_status": null,
+          "source_test": "compat.linux"
+        },
+        {
+          "id": "kernel-acpi-bios-error",
+          "title": "ACPI errors from firmware tables",
+          "component": "linux kernel log",
+          "severity": "minor",
+          "evidence_level": "observed",
+          "cause_status": null,
+          "source_test": "compat.kernel_log"
+        },
+        {
+          "id": "kernel-firmware-bug",
+          "title": "Kernel reports a firmware bug",
+          "component": "linux kernel log",
+          "severity": "minor",
+          "evidence_level": "observed",
+          "cause_status": null,
+          "source_test": "compat.kernel_log"
+        },
+        {
+          "id": "kernel-asoc-no-machine-driver",
+          "title": "No ASoC machine driver for the audio coprocessor",
+          "component": "linux kernel log",
+          "severity": "info",
+          "evidence_level": "observed",
+          "cause_status": null,
+          "source_test": "compat.kernel_log"
+        },
+        {
+          "id": "kernel-asus-wmi-fan-curve",
+          "title": "Factory fan curve query fails",
+          "component": "linux kernel log",
+          "severity": "info",
+          "evidence_level": "observed",
+          "cause_status": null,
+          "source_test": "compat.kernel_log"
+        },
+        {
+          "id": "kernel-bt-unsupported-command",
+          "title": "Bluetooth controller advertises an unsupported HCI command",
+          "component": "linux kernel log",
+          "severity": "info",
+          "evidence_level": "observed",
+          "cause_status": null,
+          "source_test": "compat.kernel_log"
+        },
+        {
+          "id": "kernel-wifi-work-suspend",
+          "title": "Wireless work queued during suspend",
+          "component": "linux kernel log",
+          "severity": "info",
+          "evidence_level": "observed",
+          "cause_status": null,
+          "source_test": "compat.kernel_log"
+        },
+        {
+          "id": "kernel-rate-limited-messages",
+          "title": "A driver logs faster than the kernel rate limit",
+          "component": "linux kernel log",
+          "severity": "info",
+          "evidence_level": "observed",
+          "cause_status": null,
+          "source_test": "compat.kernel_log"
+        },
+        {
+          "id": "kernel-typec-pm-order",
+          "title": "USB Type-C power management ordering warning",
+          "component": "linux kernel log",
+          "severity": "info",
+          "evidence_level": "observed",
+          "cause_status": null,
+          "source_test": "compat.kernel_log"
+        },
+        {
+          "id": "kernel-hid-feature-report",
+          "title": "HID feature report mismatch on an input device",
+          "component": "linux kernel log",
+          "severity": "info",
+          "evidence_level": "observed",
+          "cause_status": null,
+          "source_test": "compat.kernel_log"
+        },
+        {
+          "id": "kernel-asus-armoury-limits",
+          "title": "No power limit table for this model in asus_armoury",
+          "component": "linux kernel log",
+          "severity": "info",
+          "evidence_level": "observed",
+          "cause_status": null,
+          "source_test": "compat.kernel_log"
+        },
+        {
+          "id": "display-panel-power-savings",
+          "title": "Panel power saving level 3 is active on eDP-1",
+          "component": "display",
+          "severity": "info",
+          "evidence_level": "observed",
+          "cause_status": "possible_cause",
+          "source_test": "display.info"
+        },
+        {
+          "id": "battery-threshold-inconsistent",
+          "title": "UPower reports a charge start threshold above the end threshold",
+          "component": "battery / UPower",
+          "severity": "info",
+          "evidence_level": "observed",
+          "cause_status": "unconfirmed_hypothesis",
+          "source_test": "battery.health"
+        },
+        {
+          "id": "cpu-frequency-above-reported-limit",
+          "title": "Observed CPU frequency exceeds the limit reported by cpufreq",
+          "component": "cpu power management",
+          "severity": "minor",
+          "evidence_level": "reproduced",
+          "cause_status": "unconfirmed_hypothesis",
+          "source_test": "cpu.single_thread, cpu.multi_thread"
+        },
+        {
+          "id": "audio-capture-gain-range",
+          "title": "Microphone source volume drives a hardware gain range of up to +60 dB",
+          "component": "audio capture (Realtek ALC294)",
+          "severity": "info",
+          "evidence_level": "observed",
+          "cause_status": "unconfirmed_hypothesis",
+          "source_test": "audio.config"
+        }
+      ]
+    }
+  ],
+  "public_reference_links": [
+    "https://github.com/lionelassick-cpu/hweval/blob/main/reports/public/asus-zenbook-s16-um5606wa/REFERENCE_REPORT.md",
+    "https://github.com/lionelassick-cpu/hweval/blob/main/reports/public/asus-zenbook-s16-um5606wa/report.html",
+    "https://github.com/lionelassick-cpu/hweval/blob/main/reports/public/asus-zenbook-s16-um5606wa/manufacturer-summary.md",
+    "https://github.com/lionelassick-cpu/hweval/blob/main/reports/public/asus-zenbook-s16-um5606wa/benchmark-summary.json",
+    "https://github.com/lionelassick-cpu/hweval/blob/main/reports/public/asus-zenbook-s16-um5606wa/capabilities.json",
+    "https://github.com/lionelassick-cpu/hweval/blob/main/reports/public/asus-zenbook-s16-um5606wa/reproduction.md",
+    "https://github.com/lionelassick-cpu/hweval/blob/main/reports/public/asus-zenbook-s16-um5606wa/evaluation-manifest.json"
+  ],
+  "note_reference_links": "only approved evaluations are listed"
+}
