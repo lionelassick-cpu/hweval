@@ -121,10 +121,20 @@ hardware (one x86-64 laptop, Fedora 44, Sway on Wayland). The guided manual test
 long-running tests have not been run on hardware yet. Other distributions, architectures and
 device classes are untested.
 
+## Maintainer and development
+
+lionelassick is the project owner, maintainer and technical evaluator: they define the scope and
+methodology, run the evaluations on real hardware, review the results and decide what is published.
+
+The code and documentation were developed with Claude Code, an AI-assisted development tool by
+Anthropic, under the maintainer's direction and review. Measurements in the reports come only from
+runs of the framework on the evaluated hardware.
+
 ## Licence
 
 - Software: [Apache License 2.0](LICENSE).
 - Published test reports (`reports/public/`), the portfolio site and the documentation:
   [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0).
 
-Copyright 2026 lionelassick, project owner and maintainer. See [NOTICE](NOTICE).
+Copyright 2026 lionelassick, project owner and maintainer. See [NOTICE](NOTICE) for licence and
+development notes.

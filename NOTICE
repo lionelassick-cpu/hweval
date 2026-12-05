@@ -1,7 +1,10 @@
 hweval – Open Hardware Evaluation Framework
-Copyright 2026 lionelassick (project owner and maintainer)
+Copyright 2026 lionelassick (project owner, maintainer and technical evaluator)
 
 Software (everything except the items below): Apache License 2.0, see LICENSE.
 
 Published test reports under reports/public/, the portfolio site under portfolio/ and the
 documentation under docs/: Creative Commons Attribution 4.0 International, see LICENSE-CC-BY-4.0.
+
+Development: the code and documentation were written with the assistance of Claude Code, an
+AI-assisted development tool by Anthropic, under the direction and review of the maintainer.
